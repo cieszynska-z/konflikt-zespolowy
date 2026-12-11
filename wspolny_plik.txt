@@ -9,3 +9,6 @@ linia 7
 linia 8
 linia 9
 linia 10
+Test 1
+Test 2
+Abcd
